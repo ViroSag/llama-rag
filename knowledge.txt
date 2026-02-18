@@ -1,0 +1,5 @@
+Menusbyv is a web-based platform helping restaurants manage digital menus.
+
+It supports menu sections, items, and reviews.
+
+The platform focuses on fast UI and AI-powered features.
